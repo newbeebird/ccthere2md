@@ -30,7 +30,7 @@ python ccthere2md.py
 | 变量 | 默认 | 说明 |
 |---|---|---|
 | `CC_BASE` | `https://ccthere.org/` | 站点根。talkcc.com 已失效，其他镜像见下方 |
-| `CC_USER` | `区块碳链` | 要抓的用户名 |
+| `CC_USER` | `某某某ID` | 要抓的用户名，使用时替换成真实 ID |
 | `CC_SLEEP` | `3` | 每篇间隔秒数，别调太小 |
 | `CC_OUT` | `./西西河-<USER>` | 输出目录 |
 | `CC_COOKIE` | 空 | 正文需要登录，填 `cc=<值>` |

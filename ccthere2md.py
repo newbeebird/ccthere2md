@@ -50,7 +50,7 @@ except ImportError:
     sys.exit("需要 lxml：pip install lxml（或用 DSH 自带的 python 跑）")
 
 BASE = os.environ.get("CC_BASE", "https://ccthere.org/").rstrip("/") + "/"
-USER = os.environ.get("CC_USER", "区块碳链")
+USER = os.environ.get("CC_USER", "某某某ID")
 SLEEP = float(os.environ.get("CC_SLEEP", "3"))
 MAXPAGE = int(os.environ.get("CC_MAXPAGE", "0"))
 OUTDIR = Path(os.environ.get("CC_OUT", f"./西西河-{USER}"))
