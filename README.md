@@ -130,3 +130,7 @@ https://www.talkcc.org/
 ## License
 
 MIT
+
+## 更新记录
+
+- 2026-12-09：初始化仓库，首次发布。
