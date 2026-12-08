@@ -25,7 +25,7 @@ cc-spider-md v2 —— 抓取西西河用户全部发言，输出 Markdown。
 
 环境变量（都可选）：
     CC_BASE    站点根，默认 https://ccthere.org/
-    CC_USER    用户名，默认 区块碳链
+    CC_USER    用户名，默认 某某某ID
     CC_SLEEP   每篇间隔秒数，默认 3
     CC_MAXPAGE 最多抓多少页，0=自动探测
     CC_OUT     输出目录，默认 ./西西河-<USER>
