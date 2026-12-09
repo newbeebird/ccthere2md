@@ -1,11 +1,13 @@
 # ccthere2md
 
-把 [西西河](https://ccthere.org)（淘客熙熙）某个用户的全部发言抓成 Markdown。
+## **仅限学术交流**
+
+收集 [西西河](https://ccthere.org)（淘客熙熙）转换成 Markdown。
 
 思路参考 [pisces76/cc-spider](https://github.com/pisces76/cc-spider)，重写并改进：
 
 - **零第三方依赖**：只用 `urllib` + `lxml`，不装 requests / bs4
-- **输出 Markdown**：一个大合集 + 每篇单独文件
+- **输出 Markdown**：合集 + 每篇单独文件
 - **自动翻页**：不依赖站点的分页控件（它只显示最近两页的页码，会误导）
 - **区分主题帖 / 跟帖**：额外抓「主题帖」列表做对照
 - **按时间排序**：跨页拼接后统一重排
